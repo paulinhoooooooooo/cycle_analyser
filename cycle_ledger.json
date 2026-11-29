@@ -52,6 +52,13 @@
         "kind": "HAUSSIER",
         "return_pct": 36.9,
         "shown": "2026-09-30"
+      },
+      {
+        "debut": "2026-10-25",
+        "fin": "2026-12-02",
+        "kind": "HAUSSIER",
+        "return_pct": -1.6,
+        "shown": "2026-11-29"
       }
     ],
     "since": "2026-01-01"
